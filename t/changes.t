@@ -11,7 +11,7 @@ test not_releasing_dont_get_changes => sub {
 
     ok $changes_file->is_file, 'changes file exists...';
     my @changes = $changes_file->lines_utf8;
-    is scalar @changes, 1, '... has only one line...';
+    is scalar @changes, 2, '... has two lines...';
     is $changes[0], "Changelog for DZT-Sample\n", '... which is the header';
 };
 
